@@ -58,10 +58,6 @@ Trigger the pipeline manually:
 ```Bash
 tower run
 ```
-Watch the logs stream in real-time:
-```Bash
-tower logs -f
-```
 
 ### 5. Project Structure
 ```bash
