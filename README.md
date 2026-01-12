@@ -32,7 +32,7 @@ Built with **Python**, **Tower.dev** (Compute), and **Neon.tech** (Storage).
 * A **Neon.tech** database project.
 * The Tower CLI installed:
     ```bash
-    pip install tower-cli
+    pip install -U tower
     ```
 
 ### 2. Setup
