@@ -1,0 +1,9 @@
+[app]
+name = "weather-etl-job"
+description = "Extracts weather data and loads to Postgres"
+script = "./pipeline.py"
+source = [
+  "./pipeline.py",
+  "./requirements.txt",
+]
+
